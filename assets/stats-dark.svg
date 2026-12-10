@@ -18,5 +18,5 @@
   <rect x="24.00" y="206" width="230.27" height="10" fill="#22D3EE"/><rect x="254.27" y="206" width="182.56" height="10" fill="#A78BFA"/><rect x="436.83" y="206" width="20.59" height="10" fill="#7C3AED"/><rect x="457.42" y="206" width="13.58" height="10" fill="#0EA5E9"/>
 </g>
 <circle cx="28" cy="232" r="4" fill="#22D3EE"/><text x="38" y="236" font-size="11" fill="#8B949E">Python 51.5%</text><circle cx="131.92000000000002" cy="232" r="4" fill="#A78BFA"/><text x="141.92000000000002" y="236" font-size="11" fill="#8B949E">TypeScript 40.8%</text><circle cx="260.48" cy="232" r="4" fill="#7C3AED"/><text x="270.48" y="236" font-size="11" fill="#8B949E">HCL 4.6%</text><circle cx="339.76" cy="232" r="4" fill="#0EA5E9"/><text x="349.76" y="236" font-size="11" fill="#8B949E">Other 3.0%</text>
-<text x="471" y="242" font-size="9" fill="#8B949E" text-anchor="end" opacity="0.75">updated 09 Dec 2026 · generated in GitHub Actions</text>
+<text x="471" y="242" font-size="9" fill="#8B949E" text-anchor="end" opacity="0.75">updated 10 Dec 2026 · generated in GitHub Actions</text>
 </svg>
